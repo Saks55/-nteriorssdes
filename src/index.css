@@ -89,6 +89,35 @@
   animation: welcomeExitZoom 0.85s cubic-bezier(0.22, 1, 0.36, 1) forwards;
 }
 
+@keyframes typingCursorBlink {
+  0%, 49% {
+    opacity: 1;
+  }
+  50%, 100% {
+    opacity: 0;
+  }
+}
+
+.animate-typing-cursor {
+  animation: typingCursorBlink 0.75s step-end infinite;
+}
+
+@keyframes kenBurnsSlow {
+  0% {
+    transform: scale(1) translate3d(0, 0, 0);
+  }
+  50% {
+    transform: scale(1.08) translate3d(-1%, -1%, 0);
+  }
+  100% {
+    transform: scale(1) translate3d(0, 0, 0);
+  }
+}
+
+.animate-ken-burns {
+  animation: kenBurnsSlow 18s ease-in-out infinite;
+}
+
 /* Hide horizontal scrollbar for mobile filter pills */
 .no-scrollbar::-webkit-scrollbar {
   display: none;

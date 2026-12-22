@@ -59,6 +59,8 @@ export default function App() {
       // ignore storage errors
     }
     document.documentElement.style.backgroundColor = isLight ? '#f7f5f0' : '#0b0c0e';
+    document.documentElement.style.colorScheme = isLight ? 'light' : 'dark';
+    document.documentElement.classList.toggle('dark', !isLight);
   }, [theme, isLight]);
 
   const toggleTheme = (e) => {
@@ -877,6 +879,8 @@ export default function App() {
       <WelcomeVideoGate
         visible={welcomeGateOpen}
         onEnterSite={() => setWelcomeGateOpen(false)}
+        theme={theme}
+        onToggleTheme={toggleTheme}
       />
 
       {/* 1st Video: Click-Triggered Cinema Modal */}

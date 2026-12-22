@@ -1,6 +1,7 @@
 import React, { useState } from 'react';
 import { Award, MapPin, CheckCircle2, ArrowRight, Film } from 'lucide-react';
 import { LEADERSHIP_TEAM } from '../data/pagesData';
+import AureliaCrest from '../components/AureliaCrest';
 
 export default function AboutPage({ theme, onOpenClickFilm }) {
   const isLight = theme === 'light';
@@ -34,11 +35,7 @@ export default function AboutPage({ theme, onOpenClickFilm }) {
             isLight ? 'border-[#161618]/10 bg-white shadow-sm' : 'border-white/10 bg-[#14161b]'
           }`}
         >
-          <img
-            src="/images/aurelia-logo.png"
-            alt="Aurelia Private Estates Crest"
-            className="mx-auto h-20 object-contain"
-          />
+          <AureliaCrest theme={theme} className="mx-auto h-24 w-24" />
           <p className="mt-4 font-mono text-[11px] uppercase tracking-[0.2em] text-[#9e7b3b]">
             Geneva · Beverly Hills · Manhattan · Milan · Tokyo
           </p>
